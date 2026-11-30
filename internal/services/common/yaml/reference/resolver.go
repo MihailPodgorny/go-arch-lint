@@ -2,9 +2,10 @@ package reference
 
 import (
 	"fmt"
+	"github.com/fe3dback/go-yaml"
 	"os"
 
-	"github.com/MihailPodgorny/go-yaml/parser"
+	"github.com/fe3dback/go-yaml/parser"
 
 	"github.com/MihailPodgorny/go-arch-lint/internal/models/common"
 )
