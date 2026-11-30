@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/fe3dback/go-yaml/ast"
+	"github.com/MihailPodgorny/go-yaml/ast"
 
-	"github.com/fe3dback/go-arch-lint/internal/models/common"
+	"github.com/MihailPodgorny/go-arch-lint/internal/models/common"
 )
 
 type ref[T any] struct {

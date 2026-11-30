@@ -4,7 +4,7 @@ import (
 	_ "embed"
 	"fmt"
 
-	"github.com/fe3dback/go-arch-lint/internal/models"
+	"github.com/MihailPodgorny/go-arch-lint/internal/models"
 )
 
 //go:embed view_check.gohtml

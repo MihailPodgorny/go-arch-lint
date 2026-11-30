@@ -4,10 +4,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/fe3dback/go-yaml"
-	"github.com/fe3dback/go-yaml/parser"
+	"github.com/MihailPodgorny/go-yaml/parser"
 
-	"github.com/fe3dback/go-arch-lint/internal/models/common"
+	"github.com/MihailPodgorny/go-arch-lint/internal/models/common"
 )
 
 type Resolver struct {

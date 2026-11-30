@@ -11,8 +11,8 @@ import (
 
 	"golang.org/x/mod/modfile"
 
-	"github.com/fe3dback/go-arch-lint/internal/models"
-	"github.com/fe3dback/go-arch-lint/internal/models/common"
+	"github.com/MihailPodgorny/go-arch-lint/internal/models"
+	"github.com/MihailPodgorny/go-arch-lint/internal/models/common"
 )
 
 type Assembler struct{}

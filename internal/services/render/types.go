@@ -1,7 +1,7 @@
 package render
 
 import (
-	"github.com/fe3dback/go-arch-lint/internal/models/common"
+	"github.com/MihailPodgorny/go-arch-lint/internal/models/common"
 )
 
 type (

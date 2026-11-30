@@ -1,6 +1,6 @@
 package scanner
 
-//go:generate go run github.com/fe3dback/go-arch-lint/scripts/gen-std-packages
+//go:generate go run github.com/MihailPodgorny/go-arch-lint/scripts/gen-std-packages
 
 import (
 	"context"
@@ -16,8 +16,8 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/fe3dback/go-arch-lint/internal/models"
-	astUtil "github.com/fe3dback/go-arch-lint/internal/services/common/ast"
+	"github.com/MihailPodgorny/go-arch-lint/internal/models"
+	astUtil "github.com/MihailPodgorny/go-arch-lint/internal/services/common/ast"
 )
 
 type (

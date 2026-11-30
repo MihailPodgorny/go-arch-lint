@@ -10,8 +10,8 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/fe3dback/go-arch-lint/internal/models"
-	"github.com/fe3dback/go-arch-lint/internal/services/project/scanner"
+	"github.com/MihailPodgorny/go-arch-lint/internal/models"
+	"github.com/MihailPodgorny/go-arch-lint/internal/services/project/scanner"
 )
 
 const (
