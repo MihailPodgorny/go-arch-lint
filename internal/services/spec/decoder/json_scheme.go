@@ -6,6 +6,7 @@ import (
 	"regexp"
 	"strings"
 
+	"github.com/fe3dback/go-yaml"
 	"github.com/xeipuuv/gojsonschema"
 )
 

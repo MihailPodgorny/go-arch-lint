@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"context"
 	"fmt"
+	"github.com/fe3dback/go-yaml"
 	"os"
 
 	"github.com/MihailPodgorny/go-arch-lint/internal/models/arch"
